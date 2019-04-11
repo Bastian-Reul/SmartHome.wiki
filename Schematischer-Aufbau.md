@@ -1,0 +1,1 @@
+Jeder Raum bekommt einen HUB und mehrere Nodes. Der HUB stellt eine Bridge zwischen einem Ethernet und einem CAN Netzwerk dar, welches die Nodes untereinander und mit dem HUB verbindet.
