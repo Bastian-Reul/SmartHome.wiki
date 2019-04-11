@@ -6,8 +6,7 @@
 * Relaisschaltung
 
 # Stromversorgung
-
-blub
+![DC/DC Stromversorgunsplatine von Aliexpress](https://github.com/Bastian-Reul/SmartHome/blob/master/Bilder/Stromversorgung.png)
 
 ## Stromversorgung für Shield
 
