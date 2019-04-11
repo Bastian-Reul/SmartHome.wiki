@@ -1,4 +1,4 @@
-Die Nodes untereinander werden mit einem sechsadrigem und geschirmten Kabel miteinander verbunden.
+Die Nodes untereinander werden mit einem sechsadrigen und geschirmten Kabel miteinander verbunden.
 * Spannungsversorgung 12V
 * Gemeinsamer Massebezug GND
 * CAN-HIGH
