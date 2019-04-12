@@ -1,2 +1,2 @@
-Jeder Raum bekommt einen HUB und mehrere Nodes. Der HUB stellt eine Bridge zwischen einem Ethernet und einem CAN dar, welches die Nodes untereinander und mit dem HUB verbindet.
+Jeder Raum bekommt einen HUB und einen oder mehrere Nodes. Der HUB stellt eine Bridge zwischen einem Ethernet und einem CAN dar, welches die Nodes untereinander und mit dem HUB verbindet.
 ![Schematische Hauszeichnung](https://github.com/Bastian-Reul/SmartHome/blob/master/Bilder/Schematische_Hauszeichnung.png)
