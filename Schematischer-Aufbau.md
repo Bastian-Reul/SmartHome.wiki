@@ -1,2 +1,5 @@
 Jeder Raum bekommt einen HUB und einen oder mehrere Nodes. Der HUB stellt eine Bridge zwischen einem Ethernet und einem CAN dar, welches die Nodes untereinander und mit dem HUB verbindet.
 ![Schematische Hauszeichnung](https://github.com/Bastian-Reul/SmartHome/blob/master/Bilder/Schematische_Hauszeichnung.png)
+Die Bridges können beispielsweise auf jeder Etage von einem Etagenhub "eingesammelt", und dann mit dem zentralen Router verbunden werden. Dieser ist dann beispielsweise auch mit dem MQTT Server verbunden.
+Die Verbindung der Hubs untereinander und die Verbindung zum Server sind zwar optional (jeder Aktor und Sensor kann in seinem Raumweiten CAN Netzwerk dezentral agieren), jedoch für ein wirklich produktives Heimautomatisierungssystem unumgänglich.
+Der MQTT Server kann (muss aber explizit nicht) ein Gateway in die Außenwelt darstellen, sodass es möglich wäre, auch von außen Aktoren zu steuern.
