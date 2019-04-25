@@ -81,3 +81,5 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 Das kann z.B. so aussehen:
 ![Die importieren Bibliotheken pahoo und Jackson](https://github.com/Bastian-Reul/SmartHome/blob/master/Bilder/Eclipse/Maven%20Projekt%20Anlegen%2012.png)
 
+Jetzt können die Bibliotheken genutzt werden. In diesem Beispiel wird ein vorher erstelltes Objekt des Typs Aktor in ein JSON Objekt *gewandelt* und auf dem MQTT Server unter dem Topic *Test/objects* als String gepublished.
+![Die importieren Bibliotheken pahoo und Jackson können verwendet werden.](https://github.com/Bastian-Reul/SmartHome/blob/master/Bilder/Eclipse/Maven%20Projekt%20Anlegen%2013.png)
