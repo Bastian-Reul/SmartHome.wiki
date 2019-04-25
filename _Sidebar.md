@@ -10,6 +10,6 @@
    1. [[Java allg.|Java allg.]]
       1. [[Eclipse|Eclipse]]
       1. [[Maven|Maven]]
-   1. [[Cpp|Cpp]]
+   1. [[C++|C++]]
       1. [[Atmel Studio|Atmel Studio]]
       1. [[Arduino Bibs|Arduino Bibs]]
