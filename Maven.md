@@ -52,3 +52,12 @@ Für dieses Smart Home Projekt sind das erstmal die Bibliotheken für Pahoo und 
 
 Eingefügt in die pom.xml sieht das in Eclipse wie folgt aus:
 ![mit dem obigen Code versehene pom.xml](https://github.com/Bastian-Reul/SmartHome/blob/master/Bilder/Eclipse/Maven%20Projekt%20Anlegen%207.png)
+
+Jetzt einmal alles Speichern und danach im Package Explorer die **Maven Dependencies** updaten.
+![Package Explorer -> dieses Projekt -> Rechtsklick auf Maven Dependencies -> Refresh](https://github.com/Bastian-Reul/SmartHome/blob/master/Bilder/Eclipse/Maven%20Projekt%20Anlegen%208.png)
+
+Danach muss noch das gesamte Projekt **upgedatet** werden.
+![Package Explorer -> Rechtsklick auf dieses Projekt -> Maven -> Update Project](https://github.com/Bastian-Reul/SmartHome/blob/master/Bilder/Eclipse/Maven%20Projekt%20Anlegen%209.png)
+
+Das soeben erstelle Projekt sollte das einzige angewählte sein, mit "OK" bestätigen.
+![Mit OK das angewählte Projekt aupdaten](https://github.com/Bastian-Reul/SmartHome/blob/master/Bilder/Eclipse/Maven%20Projekt%20Anlegen%2010.png)
