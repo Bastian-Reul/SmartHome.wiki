@@ -28,7 +28,8 @@ Hierfür ein Doppelklick im Projektbaum auf die Datei pom.xml (1), und einen wei
 Hier werden jetzt die "Links" eingetragen, bei denen sich Eclipse die Bibliotheken herunterladen kann.
 Für dieses Smart Home Projekt sind das erstmal die Bibliotheken für Pahoo und Jackson. Diese Informationen werden als "Dependencies" in das pom.xml eingetragen: (wobei die erste dependency "junit" schon voreingetragen war.
 
-`  <dependencies>  
+```xml
+  <dependencies>  
     <dependency>  
       <groupId>junit</groupId>  
       <artifactId>junit</artifactId>  
@@ -46,4 +47,8 @@ Für dieses Smart Home Projekt sind das erstmal die Bibliotheken für Pahoo und 
     	<artifactId>jackson-databind</artifactId>
     	<version>2.9.8</version>
 	</dependency>
-  </dependencies>` 
+  </dependencies>
+```
+
+Eingefügt in die pom.xml sieht das in Eclipse wie folgt aus:
+![mit dem obigen Code versehene pom.xml](https://github.com/Bastian-Reul/SmartHome/blob/master/Bilder/Eclipse/Maven%20Projekt%20Anlegen%207.png)
