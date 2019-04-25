@@ -61,3 +61,23 @@ Danach muss noch das gesamte Projekt **upgedatet** werden.
 
 Das soeben erstelle Projekt sollte das einzige angewählte sein, mit "OK" bestätigen.
 ![Mit OK das angewählte Projekt aupdaten](https://github.com/Bastian-Reul/SmartHome/blob/master/Bilder/Eclipse/Maven%20Projekt%20Anlegen%2010.png)
+
+Nun kann man die Bibliotheken in seinem Programm zuerst einbinden und danach verwenden:
+![Die automatisch erzeugt App.java öffnen](https://github.com/Bastian-Reul/SmartHome/blob/master/Bilder/Eclipse/Maven%20Projekt%20Anlegen%2011.png)
+
+und die benötigten Bibliotheken importieren. 
+```java
+import org.eclipse.paho.client.mqttv3.MqttClient;
+import org.eclipse.paho.client.mqttv3.MqttConnectOptions;
+import org.eclipse.paho.client.mqttv3.MqttException;
+import org.eclipse.paho.client.mqttv3.MqttMessage;
+import org.eclipse.paho.client.mqttv3.persist.MemoryPersistence;
+
+import com.fasterxml.jackson.core.JsonGenerationException;
+import com.fasterxml.jackson.databind.JsonMappingException;
+import com.fasterxml.jackson.databind.ObjectMapper;
+```
+
+Das kann z.B. so aussehen:
+![Die importieren Bibliotheken pahoo und Jackson](https://github.com/Bastian-Reul/SmartHome/blob/master/Bilder/Eclipse/Maven%20Projekt%20Anlegen%2012.png)
+
